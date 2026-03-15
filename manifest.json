@@ -1,0 +1,40 @@
+{
+  "manifest_version": 3,
+  "name": "Gmail Inbox Cleaner",
+  "version": "1.0.0",
+  "description": "AI-powered Gmail inbox cleaner — identify and delete marketing emails in bulk.",
+  "permissions": [
+    "identity",
+    "storage",
+    "scripting",
+    "tabs"
+  ],
+  "host_permissions": [
+    "https://www.googleapis.com/*",
+    "https://gmail.googleapis.com/*",
+    "https://mail.google.com/*"
+  ],
+  "oauth2": {
+    "client_id": "766068235629-k5dojinfbkj6rprafe375e1tavcod76d.apps.googleusercontent.com",
+    "scopes": [
+      "https://www.googleapis.com/auth/gmail.readonly",
+      "https://www.googleapis.com/auth/gmail.modify"
+    ]
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
